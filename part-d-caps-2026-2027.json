@@ -1,0 +1,14 @@
+{
+  "program": "Medicare Part D & Medicare Prescription Payment Plan (M3P)",
+  "annualOutOfPocketCapUsd": {
+    "2026": 2100,
+    "2027": 2400
+  },
+  "standardMaxDeductibleUsd": {
+    "2026": 615
+  },
+  "m3pSmoothing": {
+    "monthlyCapFormula": "(annualOutOfPocketCap - ytdOutOfPocket) / remainingMonthsInYear",
+    "note": "Zero-interest monthly payment smoothing across remaining calendar months; opt-in via Part D plan."
+  }
+}
