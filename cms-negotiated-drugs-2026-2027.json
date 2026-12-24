@@ -6,11 +6,13 @@
     "manufacturer": "Bristol Myers Squibb / Pfizer",
     "category": "blood-thinners-heart",
     "negotiationCycle": 2026,
+    "status2027": "active_cpi_adjusted",
     "listPrice30DayUsd": 521,
     "mfpPrice2026Usd": 231,
-    "mfpPrice2027Usd": 231,
+    "mfpPrice2027Usd": 237,
     "cmsDiscountPct": 56,
-    "typicalTier": "Tier 3 Preferred Brand"
+    "typicalTier": "Tier 3 Preferred Brand",
+    "notes": "Cycle 1 selection; 2027 MFP updated by CMS CPI-U inflation adjustment (~2.7%)."
   },
   {
     "slug": "jardiance",
@@ -19,11 +21,13 @@
     "manufacturer": "Boehringer Ingelheim / Eli Lilly",
     "category": "diabetes-glp1",
     "negotiationCycle": 2026,
+    "status2027": "active_cpi_adjusted",
     "listPrice30DayUsd": 573,
     "mfpPrice2026Usd": 197,
-    "mfpPrice2027Usd": 197,
+    "mfpPrice2027Usd": 202,
     "cmsDiscountPct": 66,
-    "typicalTier": "Tier 3 Preferred Brand"
+    "typicalTier": "Tier 3 Preferred Brand",
+    "notes": "Cycle 1 selection; 2027 MFP updated by CMS CPI-U inflation adjustment (~2.7%)."
   },
   {
     "slug": "xarelto",
@@ -32,11 +36,13 @@
     "manufacturer": "Janssen Pharmaceuticals",
     "category": "blood-thinners-heart",
     "negotiationCycle": 2026,
+    "status2027": "exited_generic_biosimilar",
     "listPrice30DayUsd": 517,
     "mfpPrice2026Usd": 197,
-    "mfpPrice2027Usd": 197,
+    "mfpPrice2027Usd": null,
     "cmsDiscountPct": 62,
-    "typicalTier": "Tier 3 Preferred Brand"
+    "typicalTier": "Tier 3 Preferred Brand",
+    "notes": "Cycle 1 selection; deselected by CMS effective January 1, 2027 due to bona fide generic marketing."
   },
   {
     "slug": "januvia",
@@ -45,11 +51,13 @@
     "manufacturer": "Merck Sharp & Dohme",
     "category": "diabetes-glp1",
     "negotiationCycle": 2026,
+    "status2027": "active_cpi_adjusted",
     "listPrice30DayUsd": 527,
     "mfpPrice2026Usd": 113,
-    "mfpPrice2027Usd": 113,
+    "mfpPrice2027Usd": 116,
     "cmsDiscountPct": 79,
-    "typicalTier": "Tier 3 Preferred Brand"
+    "typicalTier": "Tier 3 Preferred Brand",
+    "notes": "Cycle 1 selection; 2027 MFP updated by CMS CPI-U inflation adjustment (~2.7%)."
   },
   {
     "slug": "farxiga",
@@ -58,11 +66,13 @@
     "manufacturer": "AstraZeneca",
     "category": "diabetes-glp1",
     "negotiationCycle": 2026,
+    "status2027": "active_cpi_adjusted",
     "listPrice30DayUsd": 556,
     "mfpPrice2026Usd": 178.5,
-    "mfpPrice2027Usd": 178.5,
+    "mfpPrice2027Usd": 183,
     "cmsDiscountPct": 68,
-    "typicalTier": "Tier 3 Preferred Brand"
+    "typicalTier": "Tier 3 Preferred Brand",
+    "notes": "Cycle 1 selection; 2027 MFP updated by CMS CPI-U inflation adjustment (~2.7%)."
   },
   {
     "slug": "entresto",
@@ -71,11 +81,13 @@
     "manufacturer": "Novartis Pharmaceuticals",
     "category": "blood-thinners-heart",
     "negotiationCycle": 2026,
+    "status2027": "exited_generic_biosimilar",
     "listPrice30DayUsd": 628,
     "mfpPrice2026Usd": 295,
-    "mfpPrice2027Usd": 295,
+    "mfpPrice2027Usd": null,
     "cmsDiscountPct": 53,
-    "typicalTier": "Tier 3 Preferred Brand"
+    "typicalTier": "Tier 3 Preferred Brand",
+    "notes": "Cycle 1 selection; deselected by CMS effective January 1, 2027 due to bona fide generic marketing."
   },
   {
     "slug": "enbrel",
@@ -84,11 +96,13 @@
     "manufacturer": "Amgen / Immunex",
     "category": "autoimmune-arthritis",
     "negotiationCycle": 2026,
+    "status2027": "active_cpi_adjusted",
     "listPrice30DayUsd": 7106,
     "mfpPrice2026Usd": 2355,
-    "mfpPrice2027Usd": 2355,
+    "mfpPrice2027Usd": 2419,
     "cmsDiscountPct": 67,
-    "typicalTier": "Tier 5 Specialty"
+    "typicalTier": "Tier 5 Specialty",
+    "notes": "Cycle 1 selection; 2027 MFP updated by CMS CPI-U inflation adjustment (~2.7%)."
   },
   {
     "slug": "imbruvica",
@@ -97,11 +111,13 @@
     "manufacturer": "Pharmacyclics / AbbVie",
     "category": "cancer-oncology",
     "negotiationCycle": 2026,
+    "status2027": "active_cpi_adjusted",
     "listPrice30DayUsd": 14934,
     "mfpPrice2026Usd": 9319,
-    "mfpPrice2027Usd": 9319,
+    "mfpPrice2027Usd": 9571,
     "cmsDiscountPct": 38,
-    "typicalTier": "Tier 5 Specialty"
+    "typicalTier": "Tier 5 Specialty",
+    "notes": "Cycle 1 selection; 2027 MFP updated by CMS CPI-U inflation adjustment (~2.7%)."
   },
   {
     "slug": "stelara",
@@ -110,11 +126,13 @@
     "manufacturer": "Janssen Biotech",
     "category": "autoimmune-arthritis",
     "negotiationCycle": 2026,
+    "status2027": "exited_generic_biosimilar",
     "listPrice30DayUsd": 13836,
     "mfpPrice2026Usd": 4695,
-    "mfpPrice2027Usd": 4695,
+    "mfpPrice2027Usd": null,
     "cmsDiscountPct": 66,
-    "typicalTier": "Tier 5 Specialty"
+    "typicalTier": "Tier 5 Specialty",
+    "notes": "Cycle 1 selection; deselected by CMS effective January 1, 2027 due to bona fide biosimilar marketing."
   },
   {
     "slug": "fiasp-novolog",
@@ -123,50 +141,28 @@
     "manufacturer": "Novo Nordisk",
     "category": "insulin",
     "negotiationCycle": 2026,
+    "status2027": "exited_generic_biosimilar",
     "listPrice30DayUsd": 495,
     "mfpPrice2026Usd": 119,
-    "mfpPrice2027Usd": 119,
+    "mfpPrice2027Usd": null,
     "cmsDiscountPct": 76,
-    "typicalTier": "Tier 3 Preferred Brand"
+    "typicalTier": "Tier 3 Preferred Brand",
+    "notes": "Cycle 1 selection; deselected by CMS effective January 1, 2027 due to bona fide biosimilar marketing (covered insulin remains capped at $35/mo under IRA)."
   },
   {
-    "slug": "ozempic",
-    "name": "Ozempic",
-    "genericName": "semaglutide (injection)",
+    "slug": "ozempic-rybelsus-wegovy",
+    "name": "Ozempic / Rybelsus / Wegovy",
+    "genericName": "semaglutide",
     "manufacturer": "Novo Nordisk",
     "category": "diabetes-glp1",
     "negotiationCycle": 2027,
-    "listPrice30DayUsd": 968,
-    "mfpPrice2026Usd": 968,
+    "status2027": "active_cycle2",
+    "listPrice30DayUsd": 959,
+    "mfpPrice2026Usd": null,
     "mfpPrice2027Usd": 274,
-    "cmsDiscountPct": 60,
-    "typicalTier": "Tier 3 Preferred Brand"
-  },
-  {
-    "slug": "rybelsus",
-    "name": "Rybelsus",
-    "genericName": "semaglutide (oral tablets)",
-    "manufacturer": "Novo Nordisk",
-    "category": "diabetes-glp1",
-    "negotiationCycle": 2027,
-    "listPrice30DayUsd": 968,
-    "mfpPrice2026Usd": 968,
-    "mfpPrice2027Usd": 274,
-    "cmsDiscountPct": 60,
-    "typicalTier": "Tier 3 Preferred Brand"
-  },
-  {
-    "slug": "wegovy",
-    "name": "Wegovy",
-    "genericName": "semaglutide (2.4 mg injection)",
-    "manufacturer": "Novo Nordisk",
-    "category": "diabetes-glp1",
-    "negotiationCycle": 2027,
-    "listPrice30DayUsd": 1349,
-    "mfpPrice2026Usd": 1349,
-    "mfpPrice2027Usd": 385.63,
-    "cmsDiscountPct": 60,
-    "typicalTier": "Tier 4 Non-Preferred Brand"
+    "cmsDiscountPct": 71.4,
+    "typicalTier": "Tier 3 Preferred Brand",
+    "notes": "Single CMS Cycle 2 selection covering Ozempic, Rybelsus, and Wegovy (30-day equivalent MFP $274 vs. $959 2024 baseline list price, 71.4% discount)."
   },
   {
     "slug": "trelegy-ellipta",
@@ -175,8 +171,9 @@
     "manufacturer": "GlaxoSmithKline (GSK)",
     "category": "asthma-copd",
     "negotiationCycle": 2027,
+    "status2027": "active_cycle2",
     "listPrice30DayUsd": 654,
-    "mfpPrice2026Usd": 654,
+    "mfpPrice2026Usd": null,
     "mfpPrice2027Usd": 175,
     "cmsDiscountPct": 73,
     "typicalTier": "Tier 3 Preferred Brand"
@@ -188,8 +185,9 @@
     "manufacturer": "Astellas Pharma / Pfizer",
     "category": "cancer-oncology",
     "negotiationCycle": 2027,
+    "status2027": "active_cycle2",
     "listPrice30DayUsd": 13480,
-    "mfpPrice2026Usd": 13480,
+    "mfpPrice2026Usd": null,
     "mfpPrice2027Usd": 7004,
     "cmsDiscountPct": 48,
     "typicalTier": "Tier 5 Specialty"
@@ -201,8 +199,9 @@
     "manufacturer": "Bristol Myers Squibb",
     "category": "cancer-oncology",
     "negotiationCycle": 2027,
+    "status2027": "active_cycle2",
     "listPrice30DayUsd": 21744,
-    "mfpPrice2026Usd": 21744,
+    "mfpPrice2026Usd": null,
     "mfpPrice2027Usd": 8650,
     "cmsDiscountPct": 60,
     "typicalTier": "Tier 5 Specialty"
@@ -214,8 +213,9 @@
     "manufacturer": "Pfizer",
     "category": "cancer-oncology",
     "negotiationCycle": 2027,
+    "status2027": "active_cycle2",
     "listPrice30DayUsd": 15741,
-    "mfpPrice2026Usd": 15741,
+    "mfpPrice2026Usd": null,
     "mfpPrice2027Usd": 7871,
     "cmsDiscountPct": 50,
     "typicalTier": "Tier 5 Specialty"
@@ -227,8 +227,9 @@
     "manufacturer": "Boehringer Ingelheim",
     "category": "asthma-copd",
     "negotiationCycle": 2027,
+    "status2027": "active_cycle2",
     "listPrice30DayUsd": 12622,
-    "mfpPrice2026Usd": 12622,
+    "mfpPrice2026Usd": null,
     "mfpPrice2027Usd": 6350,
     "cmsDiscountPct": 50,
     "typicalTier": "Tier 5 Specialty"
@@ -240,8 +241,9 @@
     "manufacturer": "AbbVie / Ironwood",
     "category": "digestive-gi",
     "negotiationCycle": 2027,
+    "status2027": "active_cycle2",
     "listPrice30DayUsd": 539,
-    "mfpPrice2026Usd": 539,
+    "mfpPrice2026Usd": null,
     "mfpPrice2027Usd": 136,
     "cmsDiscountPct": 75,
     "typicalTier": "Tier 3 Preferred Brand"
@@ -253,8 +255,9 @@
     "manufacturer": "AstraZeneca",
     "category": "cancer-oncology",
     "negotiationCycle": 2027,
+    "status2027": "active_cycle2",
     "listPrice30DayUsd": 14228,
-    "mfpPrice2026Usd": 14228,
+    "mfpPrice2026Usd": null,
     "mfpPrice2027Usd": 8600,
     "cmsDiscountPct": 40,
     "typicalTier": "Tier 5 Specialty"
@@ -266,8 +269,9 @@
     "manufacturer": "Teva Pharmaceuticals",
     "category": "neurology-psychiatry",
     "negotiationCycle": 2027,
+    "status2027": "active_cycle2",
     "listPrice30DayUsd": 6623,
-    "mfpPrice2026Usd": 6623,
+    "mfpPrice2026Usd": null,
     "mfpPrice2027Usd": 4093,
     "cmsDiscountPct": 38,
     "typicalTier": "Tier 5 Specialty"
@@ -279,8 +283,9 @@
     "manufacturer": "GlaxoSmithKline (GSK)",
     "category": "asthma-copd",
     "negotiationCycle": 2027,
+    "status2027": "active_cycle2",
     "listPrice30DayUsd": 397,
-    "mfpPrice2026Usd": 397,
+    "mfpPrice2026Usd": null,
     "mfpPrice2027Usd": 67,
     "cmsDiscountPct": 83,
     "typicalTier": "Tier 3 Preferred Brand"
@@ -292,8 +297,9 @@
     "manufacturer": "Salix Pharmaceuticals / Bausch Health",
     "category": "digestive-gi",
     "negotiationCycle": 2027,
+    "status2027": "active_cycle2",
     "listPrice30DayUsd": 2696,
-    "mfpPrice2026Usd": 2696,
+    "mfpPrice2026Usd": null,
     "mfpPrice2027Usd": 1000,
     "cmsDiscountPct": 63,
     "typicalTier": "Tier 5 Specialty"
@@ -305,8 +311,9 @@
     "manufacturer": "AbbVie",
     "category": "neurology-psychiatry",
     "negotiationCycle": 2027,
+    "status2027": "active_cycle2",
     "listPrice30DayUsd": 1376,
-    "mfpPrice2026Usd": 1376,
+    "mfpPrice2026Usd": null,
     "mfpPrice2027Usd": 770,
     "cmsDiscountPct": 44,
     "typicalTier": "Tier 4 Non-Preferred Brand"
@@ -318,8 +325,9 @@
     "manufacturer": "Boehringer Ingelheim / Eli Lilly",
     "category": "diabetes-glp1",
     "negotiationCycle": 2027,
+    "status2027": "active_cycle2",
     "listPrice30DayUsd": 488,
-    "mfpPrice2026Usd": 488,
+    "mfpPrice2026Usd": null,
     "mfpPrice2027Usd": 78,
     "cmsDiscountPct": 84,
     "typicalTier": "Tier 3 Preferred Brand"
@@ -331,8 +339,9 @@
     "manufacturer": "Merck Sharp & Dohme",
     "category": "diabetes-glp1",
     "negotiationCycle": 2027,
+    "status2027": "active_cycle2",
     "listPrice30DayUsd": 526,
-    "mfpPrice2026Usd": 526,
+    "mfpPrice2026Usd": null,
     "mfpPrice2027Usd": 80,
     "cmsDiscountPct": 85,
     "typicalTier": "Tier 3 Preferred Brand"
@@ -344,8 +353,9 @@
     "manufacturer": "Amgen",
     "category": "autoimmune-arthritis",
     "negotiationCycle": 2027,
+    "status2027": "active_cycle2",
     "listPrice30DayUsd": 4722,
-    "mfpPrice2026Usd": 4722,
+    "mfpPrice2026Usd": null,
     "mfpPrice2027Usd": 1650,
     "cmsDiscountPct": 65,
     "typicalTier": "Tier 5 Specialty"
